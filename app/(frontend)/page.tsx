@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "NewaNext | Best Software Company in Nepal",
     description:
       "NewaNext is a premier software company in Nepal specializing in custom web applications, SaaS development, full-stack software engineering, and modern IT solutions.",
-    url: "https://newanext.bond",
+    url: "https://newanext.com.np",
     siteName: "NewaNext",
     locale: "en_US",
     type: "website",
