@@ -19,6 +19,12 @@ export const metadata: Metadata = {
     canonical: "https://newanext.com.np/",
   },
 
+  verification: {
+    other: {
+      "msvalidate.01": "B42B3635996836BF4F13030526F2D98C",
+    },
+  },
+
   openGraph: {
     title: "NewaNext | Technology Company in Nepal",
     description:

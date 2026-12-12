@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 
 import Hero from "./components/Hero";
@@ -13,17 +12,9 @@ export const metadata: Metadata = {
   title: "NewaNext | Best Software Company in Nepal",
   description:
     "NewaNext is a premier software company in Nepal specializing in custom web applications, SaaS development, full-stack software engineering, and modern IT solutions.",
-
   alternates: {
     canonical: "/",
   },
-
-  verification: {
-    other: {
-      "msvalidate.01": "B42B3635996836BF4F13030526F2D98C",
-    },
-  },
-
   openGraph: {
     title: "NewaNext | Best Software Company in Nepal",
     description:
@@ -33,14 +24,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     type: "website",
   },
-
   twitter: {
     card: "summary_large_image",
     title: "NewaNext | Best Software Company in Nepal",
     description:
       "NewaNext is a premier software company in Nepal specializing in custom web applications, SaaS development, full-stack software engineering, and modern IT solutions.",
   },
-
   keywords: [
     "best software company in Nepal",
     "software development Nepal",
