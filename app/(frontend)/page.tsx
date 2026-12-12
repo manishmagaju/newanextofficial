@@ -52,6 +52,10 @@ export const metadata: Metadata = {
     "software consultancy Nepal",
     "digital agency Kathmandu",
   ],
+    other: {
+    "msvalidate.01": "B42B3635996836BF4F13030526F2D98C",
+  }
+  
 };
 
 export default function Home() {
