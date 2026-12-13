@@ -527,7 +527,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/civil-engineering-drawing-course",
-    image: "/images/courses/civil-drawing.jpg",
+    image: "/images/courses/civil-engineering.png",
     price: 3000,
     originalPrice: 5000,
     rating: 4.8,
