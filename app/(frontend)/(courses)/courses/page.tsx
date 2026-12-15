@@ -210,7 +210,7 @@ const courses: Course[] = [
     level: "Intermediate",
     duration: "2 Months",
     href: "/dsa-course-in-Nepal",
-    image: "/images/courses/dsa.jpg",
+    image: "/images/courses/datastructure.png",
     price: 3000,
     originalPrice: 5000,
     rating: 4.8,
