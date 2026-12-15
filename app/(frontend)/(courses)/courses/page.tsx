@@ -154,7 +154,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/web-designing-course-in-Nepal",
-    image: "/images/courses/web-designing.jpg",
+    image: "/images/courses/web-designing.png",
     price: 2500,
     originalPrice: 5000,
     rating: 4.9,
