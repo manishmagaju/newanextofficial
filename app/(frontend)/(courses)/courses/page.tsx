@@ -182,7 +182,7 @@ const courses: Course[] = [
     level: "Beginner to Advanced",
     duration: "3 Months",
     href: "/python-django-course-in-Nepal",
-    image: "/images/courses/python-django.jpg",
+    image: "/images/courses/python.png",
     price: 4000,
     originalPrice: 7000,
     rating: 4.8,
