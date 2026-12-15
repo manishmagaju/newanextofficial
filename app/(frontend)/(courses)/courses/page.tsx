@@ -196,7 +196,7 @@ const courses: Course[] = [
     level: "Beginner to Advanced",
     duration: "3 Months",
     href: "/flutter-course-in-Nepal",
-    image: "/images/courses/flutter.jpg",
+    image: "/images/courses/flutter.png",
     price: 4500,
     originalPrice: 8000,
     rating: 4.9,
