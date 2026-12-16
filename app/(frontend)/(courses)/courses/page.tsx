@@ -241,7 +241,7 @@ const courses: Course[] = [
     level: "Beginner to Advanced",
     duration: "3 Months",
     href: "/ai-machine-learning-course-in-Nepal",
-    image: "/images/courses/machine.png",
+    image: "/images/courses/ai.png",
     price: 5000,
     originalPrice: 9000,
     rating: 5.0,
