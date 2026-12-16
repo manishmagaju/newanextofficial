@@ -139,7 +139,7 @@ const courses: Course[] = [
     level: "Beginner to Advanced",
     duration: "3 Months",
     href: "/software-engineering-with-ai",
-    image: "/images/courses/Software-Engineering-with-AI.png",
+    image: "/images/courses/software-engineering.png",
     price: 5000,
     originalPrice: 10000,
     rating: 5.0,
