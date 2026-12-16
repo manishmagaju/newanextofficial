@@ -270,7 +270,7 @@ const courses: Course[] = [
     level: "Intermediate",
     duration: "2 Months",
     href: "/llm-ai-agents-course",
-    image: "/images/courses/llm-agents.jpg",
+    image: "/images/courses/llm-ai.png",
     price: 4500,
     originalPrice: 7500,
     rating: 5.0,
