@@ -302,7 +302,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/graphic-design-course",
-    image: "/images/courses/graphic-design.jpg",
+    image: "/images/courses/graphic-design.png",
     price: 2500,
     originalPrice: 4500,
     rating: 4.8,
