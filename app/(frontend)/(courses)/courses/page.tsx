@@ -288,7 +288,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/ui-ux-design-course",
-    image: "/images/courses/ui-ux.jpg",
+    image: "/images/courses/uiux.png",
     price: 3000,
     originalPrice: 5000,
     rating: 4.9,
