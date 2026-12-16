@@ -224,7 +224,7 @@ const courses: Course[] = [
     level: "Beginner to Advanced",
     duration: "2 Months",
     href: "/javascript-course",
-    image: "/images/courses/javascript.jpg",
+    image: "/images/courses/javascript.png",
     price: 2500,
     originalPrice: 4500,
     rating: 4.9,
