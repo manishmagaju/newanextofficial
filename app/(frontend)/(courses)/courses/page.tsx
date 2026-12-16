@@ -124,7 +124,7 @@ const courses: Course[] = [
     level: "Beginner to Advanced",
     duration: "3 Months",
     href: "/full-stack-development-course-in-Nepal",
-    image: "/images/courses/full-stack.jpg",
+    image: "/images/courses/full-stack.png",
     price: 5000,
     originalPrice: 10000,
     rating: 5.0,
