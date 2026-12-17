@@ -361,7 +361,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "1 Month",
     href: "/social-media-marketing-course",
-    image: "/images/courses/social-media.jpg",
+    image: "/images/courses/social-media.webp",
     price: 2000,
     originalPrice: 3500,
     rating: 4.8,
