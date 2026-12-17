@@ -347,7 +347,7 @@ const courses: Course[] = [
     level: "Beginner to Intermediate",
     duration: "1 Month",
     href: "/seo-course",
-    image: "/images/courses/seo.jpg",
+    image: "/images/courses/seo-training.webp",
     price: 2000,
     originalPrice: 3500,
     rating: 4.8,
