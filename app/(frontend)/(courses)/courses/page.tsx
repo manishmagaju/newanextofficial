@@ -256,7 +256,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/data-analytics-course-in-Nepal",
-    image: "/images/courses/ai-machine.png",
+    image: "/images/courses/data-analytics.webp",
     price: 3500,
     originalPrice: 6000,
     rating: 4.9,
