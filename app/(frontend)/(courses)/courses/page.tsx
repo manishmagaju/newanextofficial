@@ -316,7 +316,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/video-editing-course",
-    image: "/images/courses/video-editing.jpg",
+    image: "/images/courses/video-editing.webp",
     price: 3000,
     originalPrice: 5000,
     rating: 4.8,
