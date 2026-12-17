@@ -333,7 +333,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/digital-marketing-course",
-    image: "/images/courses/digital-marketing.jpg",
+    image: "/images/courses/digital-marketing.webp",
     price: 3000,
     originalPrice: 5000,
     rating: 4.9,
