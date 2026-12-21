@@ -468,7 +468,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/computerized-accounting-course",
-    image: "/images/courses/accounting.jpg",
+    image: "/images/courses/computerized-accounting.webp",
     price: 2500,
     originalPrice: 4000,
     rating: 4.9,
