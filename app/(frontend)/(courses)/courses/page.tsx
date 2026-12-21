@@ -437,7 +437,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "1 Month",
     href: "/project-management-course",
-    image: "/images/courses/project-management.jpg",
+    image: "/images/courses/roject-management.webp",
     price: 2500,
     originalPrice: 4000,
     rating: 4.8,
