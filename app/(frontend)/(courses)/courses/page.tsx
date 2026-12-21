@@ -406,7 +406,7 @@ const courses: Course[] = [
     level: "Intermediate",
     duration: "1 Month",
     href: "/docker-devops-course",
-    image: "/images/courses/docker-devops.jpg",
+    image: "/images/courses/docker.webp",
     price: 3000,
     originalPrice: 5000,
     rating: 4.9,
