@@ -168,7 +168,7 @@ const courses: Course[] = [
     level: "Intermediate",
     duration: "2 Months",
     href: "/nextjs-development-course",
-    image: "/images/courses/next-js.png",
+    image: "/images/courses/next-js.webp",
     price: 3500,
     originalPrice: 6000,
     rating: 4.9,
