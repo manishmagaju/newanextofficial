@@ -420,7 +420,7 @@ const courses: Course[] = [
     level: "Beginner to Intermediate",
     duration: "2 Months",
     href: "/cloud-computing-course",
-    image: "/images/courses/cloud-computing.jpg",
+    image: "/images/courses/cloud-computing.webp",
     price: 3500,
     originalPrice: 6000,
     rating: 4.8,
