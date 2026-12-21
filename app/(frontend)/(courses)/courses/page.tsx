@@ -499,7 +499,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/autocad-course",
-    image: "/images/courses/autocad.jpg",
+    image: "/images/courses/autocad.webp",
     price: 3000,
     originalPrice: 5000,
     rating: 4.9,
