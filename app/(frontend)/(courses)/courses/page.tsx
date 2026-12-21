@@ -378,7 +378,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/software-testing-course",
-    image: "/images/courses/software-testing.jpg",
+    image: "/images/courses/software-testing.webp",
     price: 3000,
     originalPrice: 5000,
     rating: 5.0,
