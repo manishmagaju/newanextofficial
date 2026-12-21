@@ -392,7 +392,7 @@ const courses: Course[] = [
     level: "Beginner",
     duration: "2 Months",
     href: "/cybersecurity-course",
-    image: "/images/courses/cybersecurity.jpg",
+    image: "/images/courses/cyber-security.webp",
     price: 3500,
     originalPrice: 6000,
     rating: 4.9,
